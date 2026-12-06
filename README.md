@@ -15,9 +15,10 @@ The Consumer Financial Protection Bureau (CFPB) receives hundreds of thousands o
 │   ├── 03b_cfpb_narratives_backup_before_cell21_fix.ipynb
 │   └── rag_assistant/    Gradio RAG app (see its README)
 ├── picture/              charts exported from the notebooks
+├── report/               final report (Word and PDF)
 └── README.md
 ```
-The final report (Word and PDF) will be added when it is finished.
+The final report is in `report/`: [PDF](report/CFPB_Final_Report_YusufAli.pdf) · [Word](report/CFPB_Final_Report_YusufAli.docx).
 
 ## RAG assistant
 | File | Purpose |
