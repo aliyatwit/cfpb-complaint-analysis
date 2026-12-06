@@ -1,0 +1,31 @@
+month,theme,complaints,share_%,prev_3m_avg_share_%,change_%,alert
+2024-08,Bankruptcy & public records,347,0.57,0.76,-24.7,False
+2024-08,Bureau account disputes,3376,5.58,4.53,23.2,False
+2024-08,Debt collection & validation,2062,3.41,3.98,-14.4,False
+2024-08,Identity theft & fraudulent accounts,10632,17.57,17.78,-1.2,False
+2024-08,Incorrect personal information,2706,4.47,4.51,-0.8,False
+2024-08,Late payments,6121,10.12,12.65,-20.0,False
+2024-08,Legal-template dispute letters,11416,18.87,16.53,14.1,False
+2024-08,Other credit-report problems,3104,5.13,6.44,-20.4,False
+2024-08,Unauthorized credit inquiries,5536,9.15,9.63,-5.0,False
+2024-08,Unclassified,15209,25.14,23.19,8.4,False
+2024-09,Bankruptcy & public records,398,0.67,0.67,-0.7,False
+2024-09,Bureau account disputes,3227,5.4,4.89,10.5,False
+2024-09,Debt collection & validation,1863,3.12,3.96,-21.1,False
+2024-09,Identity theft & fraudulent accounts,10036,16.81,18.02,-6.7,False
+2024-09,Incorrect personal information,2627,4.4,4.22,4.3,False
+2024-09,Late payments,6607,11.06,12.36,-10.5,False
+2024-09,Legal-template dispute letters,11079,18.55,16.71,11.1,False
+2024-09,Other credit-report problems,2670,4.47,5.67,-21.2,False
+2024-09,Unauthorized credit inquiries,6677,11.18,9.16,22.0,False
+2024-09,Unclassified,14533,24.34,24.35,-0.0,False
+2024-10,Bankruptcy & public records,395,0.62,0.63,-0.6,False
+2024-10,Bureau account disputes,3006,4.74,5.34,-11.3,False
+2024-10,Debt collection & validation,2050,3.23,3.84,-15.7,False
+2024-10,Identity theft & fraudulent accounts,11036,17.4,17.28,0.7,False
+2024-10,Incorrect personal information,3834,6.04,4.2,43.9,True
+2024-10,Late payments,7274,11.47,11.72,-2.1,False
+2024-10,Legal-template dispute letters,11123,17.54,16.99,3.2,False
+2024-10,Other credit-report problems,2559,4.03,4.94,-18.4,False
+2024-10,Unauthorized credit inquiries,6516,10.27,9.78,5.1,False
+2024-10,Unclassified,15638,24.65,25.29,-2.5,False

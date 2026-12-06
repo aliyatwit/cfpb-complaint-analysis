@@ -1,0 +1,13 @@
+Period,Topic,Method,Share MAE (percentage points),Estimated Volume MAE,Estimated Volume WAPE (%)
+Validation,Identity_Theft_Fraud,Ridge NLP,1.18,362.0,18.36
+Validation,Identity_Theft_Fraud,Previous-month share,1.54,513.0,26.02
+Validation,Identity_Theft_Fraud,Three-month average,1.37,404.0,20.5
+Validation,Unauthorized_Inquiries,Ridge NLP,1.41,440.0,26.61
+Validation,Unauthorized_Inquiries,Previous-month share,1.5,452.0,27.33
+Validation,Unauthorized_Inquiries,Three-month average,1.28,381.0,23.04
+Final Test,Identity_Theft_Fraud,Ridge NLP,0.61,276.0,10.72
+Final Test,Identity_Theft_Fraud,Previous-month share,1.0,357.0,13.85
+Final Test,Identity_Theft_Fraud,Three-month average,0.89,461.0,17.89
+Final Test,Unauthorized_Inquiries,Ridge NLP,1.03,685.0,17.85
+Final Test,Unauthorized_Inquiries,Previous-month share,0.7,570.0,14.86
+Final Test,Unauthorized_Inquiries,Three-month average,0.78,552.0,14.39

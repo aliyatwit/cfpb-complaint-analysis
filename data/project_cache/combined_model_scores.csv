@@ -1,0 +1,9 @@
+Period,Model,MAE,RMSE,MAPE (%),WAPE (%)
+Validation,Previous-month baseline,2397.0,2916.0,8.18,8.24
+Validation,Naive with drift,2810.0,3125.0,9.74,9.66
+Validation,Time-series Ridge,2400.0,3071.0,8.12,8.25
+Validation,NLP + Ridge,2480.0,3131.0,8.39,8.52
+Final Test,Previous-month baseline,4621.0,5517.0,10.95,11.57
+Final Test,Naive with drift,3657.0,4685.0,8.54,9.15
+Final Test,Time-series Ridge,6040.0,7229.0,13.85,15.12
+Final Test,NLP + Ridge,5912.0,6928.0,13.76,14.8

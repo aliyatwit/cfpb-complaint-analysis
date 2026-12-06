@@ -1,0 +1,1001 @@
+date,product,company,theme,theme_confidence,month
+2024-08-01,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.312,2024-08
+2024-08-01,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.374,2024-08
+2024-08-01,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Bureau account disputes,0.931,2024-08
+2024-08-01,Credit reporting or other personal consumer reports,"Rowland Avenue Management, Inc. A/KA Columbia Debt Recovery, LLC d/b/a Genesis",Unclassified,0.312,2024-08
+2024-08-01,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.333,2024-08
+2024-08-01,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.987,2024-08
+2024-08-01,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Debt collection & validation,0.513,2024-08
+2024-08-01,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.996,2024-08
+2024-08-01,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Incorrect personal information,0.464,2024-08
+2024-08-01,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Other credit-report problems,0.99,2024-08
+2024-08-01,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.962,2024-08
+2024-08-01,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.499,2024-08
+2024-08-01,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Debt collection & validation,0.987,2024-08
+2024-08-01,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.367,2024-08
+2024-08-01,Credit reporting or other personal consumer reports,"Portfolio Recovery Associates, LLC",Unclassified,0.374,2024-08
+2024-08-02,Credit reporting or other personal consumer reports,"Maximus Federal Services, Inc.",Identity theft & fraudulent accounts,0.861,2024-08
+2024-08-02,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unauthorized credit inquiries,0.86,2024-08
+2024-08-02,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Late payments,0.969,2024-08
+2024-08-02,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.357,2024-08
+2024-08-02,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.62,2024-08
+2024-08-02,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Late payments,0.816,2024-08
+2024-08-02,Credit reporting or other personal consumer reports,"Bread Financial Holdings, Inc.",Unclassified,0.422,2024-08
+2024-08-02,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Incorrect personal information,0.901,2024-08
+2024-08-02,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.51,2024-08
+2024-08-02,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.399,2024-08
+2024-08-02,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.996,2024-08
+2024-08-02,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.655,2024-08
+2024-08-03,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.826,2024-08
+2024-08-03,Credit reporting or other personal consumer reports,CAPITAL ONE FINANCIAL CORPORATION,Unauthorized credit inquiries,0.637,2024-08
+2024-08-03,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Incorrect personal information,0.597,2024-08
+2024-08-03,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.334,2024-08
+2024-08-03,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.912,2024-08
+2024-08-03,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.995,2024-08
+2024-08-03,Credit reporting or other personal consumer reports,LEXISNEXIS,Unclassified,0.395,2024-08
+2024-08-04,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.999,2024-08
+2024-08-04,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.835,2024-08
+2024-08-05,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Incorrect personal information,0.554,2024-08
+2024-08-05,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.999,2024-08
+2024-08-05,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.228,2024-08
+2024-08-05,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Bureau account disputes,0.586,2024-08
+2024-08-05,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.718,2024-08
+2024-08-05,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.925,2024-08
+2024-08-05,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Bureau account disputes,0.906,2024-08
+2024-08-05,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.598,2024-08
+2024-08-05,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Other credit-report problems,0.973,2024-08
+2024-08-05,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Other credit-report problems,0.778,2024-08
+2024-08-05,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.86,2024-08
+2024-08-05,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Late payments,0.962,2024-08
+2024-08-05,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.58,2024-08
+2024-08-06,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Incorrect personal information,0.995,2024-08
+2024-08-06,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unauthorized credit inquiries,0.957,2024-08
+2024-08-06,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.669,2024-08
+2024-08-06,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.647,2024-08
+2024-08-06,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Other credit-report problems,0.98,2024-08
+2024-08-06,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Other credit-report problems,0.99,2024-08
+2024-08-06,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.961,2024-08
+2024-08-06,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.485,2024-08
+2024-08-06,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unauthorized credit inquiries,0.952,2024-08
+2024-08-06,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.321,2024-08
+2024-08-07,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.268,2024-08
+2024-08-07,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unauthorized credit inquiries,0.911,2024-08
+2024-08-07,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.925,2024-08
+2024-08-07,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.374,2024-08
+2024-08-07,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.923,2024-08
+2024-08-07,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.998,2024-08
+2024-08-07,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Late payments,0.965,2024-08
+2024-08-07,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.941,2024-08
+2024-08-07,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.447,2024-08
+2024-08-07,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.999,2024-08
+2024-08-07,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unauthorized credit inquiries,1.0,2024-08
+2024-08-07,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.217,2024-08
+2024-08-07,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Bureau account disputes,0.792,2024-08
+2024-08-07,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.996,2024-08
+2024-08-07,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.832,2024-08
+2024-08-08,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unauthorized credit inquiries,0.973,2024-08
+2024-08-08,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Late payments,0.841,2024-08
+2024-08-08,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.968,2024-08
+2024-08-08,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.374,2024-08
+2024-08-08,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unauthorized credit inquiries,0.925,2024-08
+2024-08-08,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Incorrect personal information,0.984,2024-08
+2024-08-08,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.31,2024-08
+2024-08-08,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Incorrect personal information,0.967,2024-08
+2024-08-08,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.364,2024-08
+2024-08-08,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.816,2024-08
+2024-08-08,Credit reporting or other personal consumer reports,JPMORGAN CHASE & CO.,Unclassified,0.445,2024-08
+2024-08-08,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unauthorized credit inquiries,0.965,2024-08
+2024-08-08,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Incorrect personal information,0.877,2024-08
+2024-08-08,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unauthorized credit inquiries,0.956,2024-08
+2024-08-08,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Incorrect personal information,0.763,2024-08
+2024-08-08,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Late payments,0.852,2024-08
+2024-08-09,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Bankruptcy & public records,0.565,2024-08
+2024-08-09,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.797,2024-08
+2024-08-09,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.273,2024-08
+2024-08-09,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.926,2024-08
+2024-08-09,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Late payments,0.969,2024-08
+2024-08-09,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unauthorized credit inquiries,0.858,2024-08
+2024-08-09,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.941,2024-08
+2024-08-09,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.246,2024-08
+2024-08-09,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Late payments,0.988,2024-08
+2024-08-09,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.312,2024-08
+2024-08-09,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.253,2024-08
+2024-08-09,Credit reporting or other personal consumer reports,"BANK OF AMERICA, NATIONAL ASSOCIATION",Identity theft & fraudulent accounts,0.855,2024-08
+2024-08-10,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.999,2024-08
+2024-08-10,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.999,2024-08
+2024-08-10,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.97,2024-08
+2024-08-10,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.972,2024-08
+2024-08-10,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Late payments,0.839,2024-08
+2024-08-10,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.999,2024-08
+2024-08-10,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.443,2024-08
+2024-08-11,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.661,2024-08
+2024-08-11,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.566,2024-08
+2024-08-12,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.962,2024-08
+2024-08-12,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.353,2024-08
+2024-08-12,Credit reporting or other personal consumer reports,"CITIBANK, N.A.",Legal-template dispute letters,0.825,2024-08
+2024-08-12,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.2,2024-08
+2024-08-12,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Late payments,0.816,2024-08
+2024-08-12,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.943,2024-08
+2024-08-12,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Bureau account disputes,0.555,2024-08
+2024-08-12,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.358,2024-08
+2024-08-12,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unauthorized credit inquiries,0.975,2024-08
+2024-08-12,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.859,2024-08
+2024-08-12,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Other credit-report problems,0.535,2024-08
+2024-08-12,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.644,2024-08
+2024-08-12,Credit reporting or other personal consumer reports,"SOFI TECHNOLOGIES, INC.",Unclassified,0.328,2024-08
+2024-08-13,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.999,2024-08
+2024-08-13,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unauthorized credit inquiries,0.963,2024-08
+2024-08-13,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.45,2024-08
+2024-08-13,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.62,2024-08
+2024-08-13,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.485,2024-08
+2024-08-13,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Other credit-report problems,0.976,2024-08
+2024-08-13,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.673,2024-08
+2024-08-13,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.629,2024-08
+2024-08-13,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.333,2024-08
+2024-08-13,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.237,2024-08
+2024-08-13,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.848,2024-08
+2024-08-14,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Bureau account disputes,0.528,2024-08
+2024-08-14,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.68,2024-08
+2024-08-14,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.979,2024-08
+2024-08-14,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unauthorized credit inquiries,0.916,2024-08
+2024-08-14,Credit reporting or other personal consumer reports,Lendmark Financial Services,Legal-template dispute letters,0.514,2024-08
+2024-08-14,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.962,2024-08
+2024-08-14,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.971,2024-08
+2024-08-14,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Incorrect personal information,0.461,2024-08
+2024-08-14,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.294,2024-08
+2024-08-14,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.829,2024-08
+2024-08-14,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.969,2024-08
+2024-08-14,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.883,2024-08
+2024-08-15,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Late payments,0.941,2024-08
+2024-08-15,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.977,2024-08
+2024-08-15,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.244,2024-08
+2024-08-15,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.541,2024-08
+2024-08-15,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.993,2024-08
+2024-08-15,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Late payments,0.962,2024-08
+2024-08-15,Credit reporting or other personal consumer reports,AMERICAN EXPRESS COMPANY,Identity theft & fraudulent accounts,0.939,2024-08
+2024-08-15,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unauthorized credit inquiries,0.984,2024-08
+2024-08-15,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.305,2024-08
+2024-08-15,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.218,2024-08
+2024-08-15,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Late payments,0.907,2024-08
+2024-08-16,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Incorrect personal information,0.896,2024-08
+2024-08-16,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.316,2024-08
+2024-08-16,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Bureau account disputes,0.928,2024-08
+2024-08-16,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Bureau account disputes,0.578,2024-08
+2024-08-16,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.944,2024-08
+2024-08-16,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.307,2024-08
+2024-08-16,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.312,2024-08
+2024-08-16,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.569,2024-08
+2024-08-16,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Incorrect personal information,0.717,2024-08
+2024-08-16,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unauthorized credit inquiries,0.715,2024-08
+2024-08-16,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.535,2024-08
+2024-08-16,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unauthorized credit inquiries,0.885,2024-08
+2024-08-16,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Incorrect personal information,0.477,2024-08
+2024-08-16,Credit reporting or other personal consumer reports,"BANK OF AMERICA, NATIONAL ASSOCIATION",Unauthorized credit inquiries,0.52,2024-08
+2024-08-16,Credit reporting or other personal consumer reports,"CARDINAL FINANCIAL COMPANY, LIMITED PARTNERSHIP",Unclassified,0.359,2024-08
+2024-08-17,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.998,2024-08
+2024-08-17,Credit reporting or other personal consumer reports,"BANK OF AMERICA, NATIONAL ASSOCIATION",Unclassified,0.443,2024-08
+2024-08-17,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unauthorized credit inquiries,1.0,2024-08
+2024-08-17,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.999,2024-08
+2024-08-17,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unauthorized credit inquiries,0.57,2024-08
+2024-08-17,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.52,2024-08
+2024-08-18,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.886,2024-08
+2024-08-19,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.312,2024-08
+2024-08-19,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Bureau account disputes,0.555,2024-08
+2024-08-19,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.218,2024-08
+2024-08-19,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.976,2024-08
+2024-08-19,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.433,2024-08
+2024-08-19,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Late payments,0.947,2024-08
+2024-08-19,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.412,2024-08
+2024-08-19,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.28,2024-08
+2024-08-19,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.955,2024-08
+2024-08-19,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Bureau account disputes,0.454,2024-08
+2024-08-19,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Incorrect personal information,0.902,2024-08
+2024-08-20,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.517,2024-08
+2024-08-20,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Other credit-report problems,0.888,2024-08
+2024-08-20,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unauthorized credit inquiries,0.972,2024-08
+2024-08-20,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Bureau account disputes,0.591,2024-08
+2024-08-20,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.377,2024-08
+2024-08-20,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unauthorized credit inquiries,0.62,2024-08
+2024-08-20,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.96,2024-08
+2024-08-20,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.535,2024-08
+2024-08-20,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Incorrect personal information,0.532,2024-08
+2024-08-20,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.358,2024-08
+2024-08-20,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.422,2024-08
+2024-08-20,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unauthorized credit inquiries,0.883,2024-08
+2024-08-20,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unauthorized credit inquiries,0.982,2024-08
+2024-08-20,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.408,2024-08
+2024-08-20,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Late payments,0.945,2024-08
+2024-08-20,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Late payments,0.969,2024-08
+2024-08-21,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.408,2024-08
+2024-08-21,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Incorrect personal information,0.967,2024-08
+2024-08-21,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.989,2024-08
+2024-08-21,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.182,2024-08
+2024-08-21,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.948,2024-08
+2024-08-21,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.377,2024-08
+2024-08-21,Credit reporting or other personal consumer reports,LEXISNEXIS,Unclassified,0.377,2024-08
+2024-08-21,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.452,2024-08
+2024-08-21,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unauthorized credit inquiries,0.997,2024-08
+2024-08-21,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.349,2024-08
+2024-08-21,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.47,2024-08
+2024-08-21,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Late payments,0.944,2024-08
+2024-08-21,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.535,2024-08
+2024-08-21,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.689,2024-08
+2024-08-21,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Debt collection & validation,0.871,2024-08
+2024-08-21,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Bureau account disputes,0.857,2024-08
+2024-08-21,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Other credit-report problems,0.978,2024-08
+2024-08-22,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.45,2024-08
+2024-08-22,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.253,2024-08
+2024-08-22,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.999,2024-08
+2024-08-22,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unauthorized credit inquiries,0.982,2024-08
+2024-08-22,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.36,2024-08
+2024-08-22,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Other credit-report problems,0.897,2024-08
+2024-08-22,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Late payments,0.816,2024-08
+2024-08-22,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.948,2024-08
+2024-08-22,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.541,2024-08
+2024-08-22,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.92,2024-08
+2024-08-22,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.567,2024-08
+2024-08-23,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Bureau account disputes,0.524,2024-08
+2024-08-23,Credit reporting or other personal consumer reports,SYNCHRONY FINANCIAL,Late payments,0.489,2024-08
+2024-08-23,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Other credit-report problems,0.99,2024-08
+2024-08-23,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.666,2024-08
+2024-08-23,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unauthorized credit inquiries,0.967,2024-08
+2024-08-23,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Other credit-report problems,0.973,2024-08
+2024-08-23,Credit reporting or other personal consumer reports,FISERV FINXACT CORE,Unclassified,0.234,2024-08
+2024-08-23,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Other credit-report problems,0.99,2024-08
+2024-08-23,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.74,2024-08
+2024-08-23,Credit reporting or other personal consumer reports,"ID Analytics, Inc.",Unclassified,0.234,2024-08
+2024-08-23,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Incorrect personal information,0.753,2024-08
+2024-08-23,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Late payments,0.73,2024-08
+2024-08-24,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.305,2024-08
+2024-08-24,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.876,2024-08
+2024-08-24,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Other credit-report problems,0.973,2024-08
+2024-08-24,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.986,2024-08
+2024-08-24,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.331,2024-08
+2024-08-24,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Bureau account disputes,0.718,2024-08
+2024-08-25,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.363,2024-08
+2024-08-25,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Late payments,0.574,2024-08
+2024-08-25,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.922,2024-08
+2024-08-25,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.219,2024-08
+2024-08-26,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.811,2024-08
+2024-08-26,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.947,2024-08
+2024-08-26,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.619,2024-08
+2024-08-26,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.255,2024-08
+2024-08-26,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.479,2024-08
+2024-08-26,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.962,2024-08
+2024-08-26,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.99,2024-08
+2024-08-26,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unauthorized credit inquiries,0.971,2024-08
+2024-08-26,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.998,2024-08
+2024-08-26,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.96,2024-08
+2024-08-26,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.662,2024-08
+2024-08-26,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unauthorized credit inquiries,0.989,2024-08
+2024-08-26,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.45,2024-08
+2024-08-26,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.916,2024-08
+2024-08-27,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Incorrect personal information,0.97,2024-08
+2024-08-27,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unauthorized credit inquiries,0.993,2024-08
+2024-08-27,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.266,2024-08
+2024-08-27,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.312,2024-08
+2024-08-27,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.662,2024-08
+2024-08-27,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.426,2024-08
+2024-08-27,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.44,2024-08
+2024-08-27,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Bureau account disputes,0.531,2024-08
+2024-08-27,Credit reporting or other personal consumer reports,American Coradius International LLC,Identity theft & fraudulent accounts,0.713,2024-08
+2024-08-27,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.592,2024-08
+2024-08-27,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.639,2024-08
+2024-08-27,Credit reporting or other personal consumer reports,FIFTH THIRD FINANCIAL CORPORATION,Unclassified,0.364,2024-08
+2024-08-27,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.999,2024-08
+2024-08-27,Credit reporting or other personal consumer reports,CAPITAL ONE FINANCIAL CORPORATION,Late payments,0.451,2024-08
+2024-08-27,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.359,2024-08
+2024-08-27,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.562,2024-08
+2024-08-27,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.391,2024-08
+2024-08-27,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.93,2024-08
+2024-08-27,Credit reporting or other personal consumer reports,Rent Recovery Solutions,Incorrect personal information,0.77,2024-08
+2024-08-28,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.229,2024-08
+2024-08-28,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.312,2024-08
+2024-08-28,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.679,2024-08
+2024-08-28,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Other credit-report problems,0.966,2024-08
+2024-08-28,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Debt collection & validation,0.98,2024-08
+2024-08-28,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.628,2024-08
+2024-08-28,Credit reporting or other personal consumer reports,Winklevoss Exchange LLC,Late payments,0.937,2024-08
+2024-08-28,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Incorrect personal information,0.954,2024-08
+2024-08-28,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.925,2024-08
+2024-08-29,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.689,2024-08
+2024-08-29,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.312,2024-08
+2024-08-29,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Bureau account disputes,0.768,2024-08
+2024-08-29,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.553,2024-08
+2024-08-29,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.777,2024-08
+2024-08-29,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.964,2024-08
+2024-08-29,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.373,2024-08
+2024-08-29,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.449,2024-08
+2024-08-29,Credit reporting or other personal consumer reports,LEXISNEXIS,Unauthorized credit inquiries,0.616,2024-08
+2024-08-29,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.303,2024-08
+2024-08-29,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.33,2024-08
+2024-08-29,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.968,2024-08
+2024-08-29,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Late payments,0.816,2024-08
+2024-08-30,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.442,2024-08
+2024-08-30,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Late payments,0.934,2024-08
+2024-08-30,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Other credit-report problems,0.503,2024-08
+2024-08-30,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Other credit-report problems,0.99,2024-08
+2024-08-30,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.468,2024-08
+2024-08-30,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.276,2024-08
+2024-08-30,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.25,2024-08
+2024-08-30,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.901,2024-08
+2024-08-30,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.25,2024-08
+2024-08-30,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.388,2024-08
+2024-08-31,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.292,2024-08
+2024-08-31,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.999,2024-08
+2024-08-31,Credit reporting or other personal consumer reports,"Medical Data Systems, Inc.",Legal-template dispute letters,0.648,2024-08
+2024-08-31,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Debt collection & validation,0.938,2024-08
+2024-08-31,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Bureau account disputes,0.51,2024-08
+2024-08-31,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.237,2024-08
+2024-08-31,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unauthorized credit inquiries,0.66,2024-08
+2024-08-31,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.999,2024-08
+2024-09-01,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unauthorized credit inquiries,0.788,2024-09
+2024-09-01,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Late payments,0.755,2024-09
+2024-09-02,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.52,2024-09
+2024-09-02,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.343,2024-09
+2024-09-02,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.372,2024-09
+2024-09-02,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Other credit-report problems,0.99,2024-09
+2024-09-02,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.374,2024-09
+2024-09-02,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Incorrect personal information,0.964,2024-09
+2024-09-02,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.736,2024-09
+2024-09-02,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unauthorized credit inquiries,0.944,2024-09
+2024-09-02,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Late payments,0.952,2024-09
+2024-09-03,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.45,2024-09
+2024-09-03,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Late payments,0.816,2024-09
+2024-09-03,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Late payments,0.525,2024-09
+2024-09-03,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.268,2024-09
+2024-09-03,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.925,2024-09
+2024-09-03,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Other credit-report problems,0.99,2024-09
+2024-09-03,Credit reporting or other personal consumer reports,Army and Air Force Exchange Service,Other credit-report problems,0.852,2024-09
+2024-09-03,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unauthorized credit inquiries,0.997,2024-09
+2024-09-03,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.968,2024-09
+2024-09-03,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.587,2024-09
+2024-09-03,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.68,2024-09
+2024-09-03,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Late payments,0.816,2024-09
+2024-09-03,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Incorrect personal information,0.522,2024-09
+2024-09-03,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.368,2024-09
+2024-09-03,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.198,2024-09
+2024-09-03,Credit reporting or other personal consumer reports,"CITIBANK, N.A.",Identity theft & fraudulent accounts,0.901,2024-09
+2024-09-04,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.968,2024-09
+2024-09-04,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unauthorized credit inquiries,0.982,2024-09
+2024-09-04,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Late payments,0.838,2024-09
+2024-09-04,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.59,2024-09
+2024-09-04,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.995,2024-09
+2024-09-04,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.357,2024-09
+2024-09-04,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.442,2024-09
+2024-09-04,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Incorrect personal information,0.522,2024-09
+2024-09-04,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.907,2024-09
+2024-09-04,Credit reporting or other personal consumer reports,"CITIBANK, N.A.",Identity theft & fraudulent accounts,0.946,2024-09
+2024-09-04,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.995,2024-09
+2024-09-04,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Other credit-report problems,0.973,2024-09
+2024-09-05,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.339,2024-09
+2024-09-05,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.779,2024-09
+2024-09-05,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Debt collection & validation,0.998,2024-09
+2024-09-05,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.689,2024-09
+2024-09-05,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Incorrect personal information,0.522,2024-09
+2024-09-05,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.707,2024-09
+2024-09-05,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Incorrect personal information,0.509,2024-09
+2024-09-05,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.312,2024-09
+2024-09-05,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unauthorized credit inquiries,0.993,2024-09
+2024-09-05,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.33,2024-09
+2024-09-05,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.452,2024-09
+2024-09-05,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.349,2024-09
+2024-09-05,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Late payments,0.816,2024-09
+2024-09-06,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unauthorized credit inquiries,0.956,2024-09
+2024-09-06,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Bankruptcy & public records,0.477,2024-09
+2024-09-06,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.929,2024-09
+2024-09-06,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.689,2024-09
+2024-09-06,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.816,2024-09
+2024-09-06,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.479,2024-09
+2024-09-06,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.563,2024-09
+2024-09-06,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.529,2024-09
+2024-09-06,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Incorrect personal information,0.509,2024-09
+2024-09-06,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.962,2024-09
+2024-09-06,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.173,2024-09
+2024-09-06,Credit reporting or other personal consumer reports,"Strategic Alliances, Inc.",Late payments,0.965,2024-09
+2024-09-06,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.999,2024-09
+2024-09-06,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.654,2024-09
+2024-09-06,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.409,2024-09
+2024-09-06,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.998,2024-09
+2024-09-06,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.179,2024-09
+2024-09-06,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.998,2024-09
+2024-09-06,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.349,2024-09
+2024-09-06,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Late payments,0.973,2024-09
+2024-09-07,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.998,2024-09
+2024-09-07,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.989,2024-09
+2024-09-07,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unauthorized credit inquiries,0.559,2024-09
+2024-09-07,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.949,2024-09
+2024-09-07,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Bureau account disputes,0.637,2024-09
+2024-09-07,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.408,2024-09
+2024-09-08,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Late payments,0.572,2024-09
+2024-09-08,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Bureau account disputes,0.627,2024-09
+2024-09-09,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.816,2024-09
+2024-09-09,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.661,2024-09
+2024-09-09,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.547,2024-09
+2024-09-09,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unauthorized credit inquiries,0.982,2024-09
+2024-09-09,Credit reporting or other personal consumer reports,Advanced Resolution Services Inc.,Legal-template dispute letters,0.499,2024-09
+2024-09-09,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Incorrect personal information,0.597,2024-09
+2024-09-09,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Incorrect personal information,0.541,2024-09
+2024-09-09,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.967,2024-09
+2024-09-09,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.48,2024-09
+2024-09-09,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.654,2024-09
+2024-09-09,Credit reporting or other personal consumer reports,SYNCHRONY FINANCIAL,Unauthorized credit inquiries,0.865,2024-09
+2024-09-09,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unauthorized credit inquiries,0.99,2024-09
+2024-09-09,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.599,2024-09
+2024-09-09,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Incorrect personal information,0.541,2024-09
+2024-09-10,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.394,2024-09
+2024-09-10,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.999,2024-09
+2024-09-10,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.237,2024-09
+2024-09-10,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.991,2024-09
+2024-09-10,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.949,2024-09
+2024-09-10,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unauthorized credit inquiries,0.998,2024-09
+2024-09-10,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.274,2024-09
+2024-09-10,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.949,2024-09
+2024-09-10,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Other credit-report problems,0.93,2024-09
+2024-09-10,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.907,2024-09
+2024-09-10,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.255,2024-09
+2024-09-10,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.385,2024-09
+2024-09-10,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.999,2024-09
+2024-09-11,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.271,2024-09
+2024-09-11,Credit reporting or other personal consumer reports,LendingPoint Holdings LLC,Legal-template dispute letters,0.534,2024-09
+2024-09-11,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Late payments,0.952,2024-09
+2024-09-11,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.925,2024-09
+2024-09-11,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.457,2024-09
+2024-09-11,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.945,2024-09
+2024-09-11,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.732,2024-09
+2024-09-11,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unauthorized credit inquiries,0.971,2024-09
+2024-09-11,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Bureau account disputes,0.506,2024-09
+2024-09-11,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Other credit-report problems,0.978,2024-09
+2024-09-11,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.661,2024-09
+2024-09-11,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Other credit-report problems,0.875,2024-09
+2024-09-11,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.901,2024-09
+2024-09-11,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.246,2024-09
+2024-09-11,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.925,2024-09
+2024-09-11,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.449,2024-09
+2024-09-11,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.479,2024-09
+2024-09-11,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.309,2024-09
+2024-09-12,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Late payments,0.816,2024-09
+2024-09-12,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.997,2024-09
+2024-09-12,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Other credit-report problems,0.973,2024-09
+2024-09-12,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.312,2024-09
+2024-09-12,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Incorrect personal information,0.522,2024-09
+2024-09-12,Credit reporting or other personal consumer reports,Resurgent Capital Services L.P.,Unclassified,0.288,2024-09
+2024-09-12,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.999,2024-09
+2024-09-12,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unauthorized credit inquiries,0.779,2024-09
+2024-09-12,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.358,2024-09
+2024-09-12,Credit reporting or other personal consumer reports,JPMORGAN CHASE & CO.,Legal-template dispute letters,0.847,2024-09
+2024-09-12,Credit reporting or other personal consumer reports,LEXISNEXIS,Unauthorized credit inquiries,0.781,2024-09
+2024-09-12,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.32,2024-09
+2024-09-13,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.538,2024-09
+2024-09-13,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Late payments,0.962,2024-09
+2024-09-13,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.968,2024-09
+2024-09-13,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.321,2024-09
+2024-09-13,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.52,2024-09
+2024-09-13,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.647,2024-09
+2024-09-13,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.312,2024-09
+2024-09-13,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.962,2024-09
+2024-09-13,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.993,2024-09
+2024-09-13,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unauthorized credit inquiries,0.999,2024-09
+2024-09-13,Credit reporting or other personal consumer reports,Thaxton Investment Corporation,Late payments,0.907,2024-09
+2024-09-13,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.907,2024-09
+2024-09-13,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Late payments,0.597,2024-09
+2024-09-13,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Incorrect personal information,0.522,2024-09
+2024-09-13,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Incorrect personal information,0.462,2024-09
+2024-09-13,Credit reporting or other personal consumer reports,"Affirm Holdings, Inc",Unclassified,0.326,2024-09
+2024-09-13,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unauthorized credit inquiries,0.982,2024-09
+2024-09-13,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.807,2024-09
+2024-09-14,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.998,2024-09
+2024-09-14,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.381,2024-09
+2024-09-14,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Other credit-report problems,0.933,2024-09
+2024-09-14,Credit reporting or other personal consumer reports,BANCO POPULAR DE PUERTO RICO,Unauthorized credit inquiries,0.869,2024-09
+2024-09-14,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.907,2024-09
+2024-09-14,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Incorrect personal information,0.785,2024-09
+2024-09-14,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.999,2024-09
+2024-09-15,Credit reporting or other personal consumer reports,ENCORE CAPITAL GROUP INC.,Debt collection & validation,0.99,2024-09
+2024-09-15,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.999,2024-09
+2024-09-15,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.457,2024-09
+2024-09-15,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.655,2024-09
+2024-09-16,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.953,2024-09
+2024-09-16,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.312,2024-09
+2024-09-16,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.385,2024-09
+2024-09-16,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.886,2024-09
+2024-09-16,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.333,2024-09
+2024-09-16,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Debt collection & validation,0.949,2024-09
+2024-09-16,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.657,2024-09
+2024-09-16,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.394,2024-09
+2024-09-16,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.482,2024-09
+2024-09-16,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Late payments,1.0,2024-09
+2024-09-16,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.999,2024-09
+2024-09-16,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.732,2024-09
+2024-09-16,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.943,2024-09
+2024-09-16,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Late payments,0.816,2024-09
+2024-09-16,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Other credit-report problems,0.764,2024-09
+2024-09-16,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.377,2024-09
+2024-09-16,Credit reporting or other personal consumer reports,"Byrider Franchising, LLC",Legal-template dispute letters,0.95,2024-09
+2024-09-16,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.554,2024-09
+2024-09-17,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unauthorized credit inquiries,0.982,2024-09
+2024-09-17,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.777,2024-09
+2024-09-17,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.527,2024-09
+2024-09-17,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.632,2024-09
+2024-09-17,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Other credit-report problems,0.978,2024-09
+2024-09-17,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.925,2024-09
+2024-09-17,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.265,2024-09
+2024-09-17,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unauthorized credit inquiries,0.982,2024-09
+2024-09-17,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Late payments,0.952,2024-09
+2024-09-17,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unauthorized credit inquiries,0.812,2024-09
+2024-09-17,Credit reporting or other personal consumer reports,TRANSWORLD SYSTEMS INC,Debt collection & validation,0.581,2024-09
+2024-09-17,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unauthorized credit inquiries,0.982,2024-09
+2024-09-17,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unauthorized credit inquiries,0.833,2024-09
+2024-09-17,Credit reporting or other personal consumer reports,ALLY FINANCIAL INC.,Unauthorized credit inquiries,0.707,2024-09
+2024-09-17,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Bankruptcy & public records,0.788,2024-09
+2024-09-17,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Other credit-report problems,0.99,2024-09
+2024-09-18,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.639,2024-09
+2024-09-18,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Other credit-report problems,0.776,2024-09
+2024-09-18,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.312,2024-09
+2024-09-18,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.284,2024-09
+2024-09-18,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Late payments,0.962,2024-09
+2024-09-18,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.602,2024-09
+2024-09-18,Credit reporting or other personal consumer reports,"CAINE & WEINER COMPANY, INC.",Identity theft & fraudulent accounts,0.972,2024-09
+2024-09-18,Credit reporting or other personal consumer reports,"CITIBANK, N.A.",Unclassified,0.398,2024-09
+2024-09-18,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.333,2024-09
+2024-09-18,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unauthorized credit inquiries,0.833,2024-09
+2024-09-18,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.399,2024-09
+2024-09-19,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.58,2024-09
+2024-09-19,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.355,2024-09
+2024-09-19,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.414,2024-09
+2024-09-19,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Other credit-report problems,0.98,2024-09
+2024-09-19,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.689,2024-09
+2024-09-19,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.689,2024-09
+2024-09-19,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.283,2024-09
+2024-09-19,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Incorrect personal information,0.803,2024-09
+2024-09-19,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.738,2024-09
+2024-09-19,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.356,2024-09
+2024-09-19,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.479,2024-09
+2024-09-19,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.968,2024-09
+2024-09-19,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Debt collection & validation,0.754,2024-09
+2024-09-20,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.999,2024-09
+2024-09-20,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.941,2024-09
+2024-09-20,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.907,2024-09
+2024-09-20,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.886,2024-09
+2024-09-20,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.949,2024-09
+2024-09-20,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unauthorized credit inquiries,0.982,2024-09
+2024-09-20,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.689,2024-09
+2024-09-20,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.907,2024-09
+2024-09-20,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.816,2024-09
+2024-09-20,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.349,2024-09
+2024-09-20,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.968,2024-09
+2024-09-20,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Debt collection & validation,0.995,2024-09
+2024-09-20,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Other credit-report problems,0.984,2024-09
+2024-09-20,Credit reporting or other personal consumer reports,"PENNYMAC LOAN SERVICES, LLC.",Late payments,0.974,2024-09
+2024-09-20,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.312,2024-09
+2024-09-20,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.955,2024-09
+2024-09-20,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.485,2024-09
+2024-09-20,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unauthorized credit inquiries,0.902,2024-09
+2024-09-21,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.377,2024-09
+2024-09-21,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Debt collection & validation,0.804,2024-09
+2024-09-21,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Late payments,0.699,2024-09
+2024-09-21,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.998,2024-09
+2024-09-21,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unauthorized credit inquiries,0.812,2024-09
+2024-09-21,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.998,2024-09
+2024-09-22,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.855,2024-09
+2024-09-22,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.338,2024-09
+2024-09-22,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unauthorized credit inquiries,1.0,2024-09
+2024-09-22,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Other credit-report problems,0.973,2024-09
+2024-09-23,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.473,2024-09
+2024-09-23,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Bureau account disputes,0.676,2024-09
+2024-09-23,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.305,2024-09
+2024-09-23,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.581,2024-09
+2024-09-23,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.229,2024-09
+2024-09-23,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.81,2024-09
+2024-09-23,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.33,2024-09
+2024-09-23,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.999,2024-09
+2024-09-23,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Bureau account disputes,0.49,2024-09
+2024-09-23,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.535,2024-09
+2024-09-23,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Late payments,0.975,2024-09
+2024-09-23,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Bureau account disputes,0.841,2024-09
+2024-09-23,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unauthorized credit inquiries,0.666,2024-09
+2024-09-23,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.989,2024-09
+2024-09-23,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.689,2024-09
+2024-09-23,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.656,2024-09
+2024-09-24,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.554,2024-09
+2024-09-24,Credit reporting or other personal consumer reports,"BANK OF AMERICA, NATIONAL ASSOCIATION",Unclassified,0.379,2024-09
+2024-09-24,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Bureau account disputes,0.799,2024-09
+2024-09-24,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Bankruptcy & public records,0.997,2024-09
+2024-09-24,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.661,2024-09
+2024-09-24,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Bureau account disputes,0.671,2024-09
+2024-09-24,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Late payments,0.629,2024-09
+2024-09-24,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.999,2024-09
+2024-09-24,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Late payments,0.956,2024-09
+2024-09-24,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.551,2024-09
+2024-09-24,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.661,2024-09
+2024-09-24,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.188,2024-09
+2024-09-24,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unauthorized credit inquiries,0.62,2024-09
+2024-09-24,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.816,2024-09
+2024-09-24,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unauthorized credit inquiries,0.767,2024-09
+2024-09-25,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.999,2024-09
+2024-09-25,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.3,2024-09
+2024-09-25,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.479,2024-09
+2024-09-25,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.71,2024-09
+2024-09-25,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Late payments,0.703,2024-09
+2024-09-25,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unauthorized credit inquiries,0.958,2024-09
+2024-09-25,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unauthorized credit inquiries,0.609,2024-09
+2024-09-25,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.999,2024-09
+2024-09-25,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Other credit-report problems,0.682,2024-09
+2024-09-25,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.312,2024-09
+2024-09-25,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.891,2024-09
+2024-09-25,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unauthorized credit inquiries,0.858,2024-09
+2024-09-25,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Bureau account disputes,0.461,2024-09
+2024-09-25,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.61,2024-09
+2024-09-25,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.441,2024-09
+2024-09-25,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.968,2024-09
+2024-09-26,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.442,2024-09
+2024-09-26,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.282,2024-09
+2024-09-26,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unauthorized credit inquiries,0.645,2024-09
+2024-09-26,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.417,2024-09
+2024-09-26,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.999,2024-09
+2024-09-26,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.919,2024-09
+2024-09-26,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.961,2024-09
+2024-09-26,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.438,2024-09
+2024-09-26,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.669,2024-09
+2024-09-26,Credit reporting or other personal consumer reports,LEXISNEXIS,Unclassified,0.363,2024-09
+2024-09-26,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.52,2024-09
+2024-09-26,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Other credit-report problems,0.454,2024-09
+2024-09-26,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.535,2024-09
+2024-09-26,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Incorrect personal information,0.509,2024-09
+2024-09-27,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Late payments,0.947,2024-09
+2024-09-27,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.468,2024-09
+2024-09-27,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Incorrect personal information,0.541,2024-09
+2024-09-28,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.413,2024-09
+2024-09-28,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.706,2024-09
+2024-09-28,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.382,2024-09
+2024-09-28,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Late payments,0.872,2024-09
+2024-09-28,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.945,2024-09
+2024-09-28,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Debt collection & validation,0.67,2024-09
+2024-09-28,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unauthorized credit inquiries,0.57,2024-09
+2024-09-28,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.998,2024-09
+2024-09-28,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.391,2024-09
+2024-09-28,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.874,2024-09
+2024-09-28,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.999,2024-09
+2024-09-28,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Debt collection & validation,0.679,2024-09
+2024-09-29,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.661,2024-09
+2024-09-29,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.776,2024-09
+2024-09-29,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.993,2024-09
+2024-09-29,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unauthorized credit inquiries,0.982,2024-09
+2024-09-30,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unauthorized credit inquiries,0.96,2024-09
+2024-09-30,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.732,2024-09
+2024-09-30,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.658,2024-09
+2024-09-30,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.619,2024-09
+2024-09-30,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Other credit-report problems,0.99,2024-09
+2024-09-30,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Bureau account disputes,0.585,2024-09
+2024-09-30,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.479,2024-09
+2024-09-30,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.417,2024-09
+2024-09-30,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.333,2024-09
+2024-09-30,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.999,2024-09
+2024-09-30,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.998,2024-09
+2024-09-30,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.816,2024-09
+2024-09-30,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.351,2024-09
+2024-09-30,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.237,2024-09
+2024-09-30,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Incorrect personal information,0.582,2024-09
+2024-09-30,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unauthorized credit inquiries,0.854,2024-09
+2024-10-01,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Other credit-report problems,0.99,2024-10
+2024-10-01,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.925,2024-10
+2024-10-01,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.639,2024-10
+2024-10-01,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.444,2024-10
+2024-10-01,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unauthorized credit inquiries,0.694,2024-10
+2024-10-01,Credit reporting or other personal consumer reports,Self Financial Inc.,Other credit-report problems,0.76,2024-10
+2024-10-01,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.384,2024-10
+2024-10-01,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.9,2024-10
+2024-10-01,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.346,2024-10
+2024-10-01,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.962,2024-10
+2024-10-01,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.689,2024-10
+2024-10-01,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.236,2024-10
+2024-10-01,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Incorrect personal information,0.967,2024-10
+2024-10-01,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.619,2024-10
+2024-10-01,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Incorrect personal information,0.481,2024-10
+2024-10-02,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.689,2024-10
+2024-10-02,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.689,2024-10
+2024-10-02,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.982,2024-10
+2024-10-02,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.375,2024-10
+2024-10-02,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.942,2024-10
+2024-10-02,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Incorrect personal information,0.509,2024-10
+2024-10-02,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Debt collection & validation,0.99,2024-10
+2024-10-02,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.321,2024-10
+2024-10-02,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.689,2024-10
+2024-10-02,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Late payments,0.816,2024-10
+2024-10-02,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Bureau account disputes,0.903,2024-10
+2024-10-02,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.932,2024-10
+2024-10-02,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.333,2024-10
+2024-10-02,Credit reporting or other personal consumer reports,"BMW Financial Services NA, LLC",Unclassified,0.44,2024-10
+2024-10-02,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.686,2024-10
+2024-10-02,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.925,2024-10
+2024-10-02,Credit reporting or other personal consumer reports,JPMORGAN CHASE & CO.,Unauthorized credit inquiries,0.884,2024-10
+2024-10-02,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.999,2024-10
+2024-10-02,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.948,2024-10
+2024-10-02,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.736,2024-10
+2024-10-02,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.81,2024-10
+2024-10-02,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.925,2024-10
+2024-10-02,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.789,2024-10
+2024-10-02,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.52,2024-10
+2024-10-02,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Bureau account disputes,0.903,2024-10
+2024-10-02,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.92,2024-10
+2024-10-02,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.948,2024-10
+2024-10-03,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Other credit-report problems,0.935,2024-10
+2024-10-03,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unauthorized credit inquiries,0.497,2024-10
+2024-10-03,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.404,2024-10
+2024-10-03,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unauthorized credit inquiries,0.982,2024-10
+2024-10-03,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unauthorized credit inquiries,0.653,2024-10
+2024-10-03,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Late payments,0.962,2024-10
+2024-10-03,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.418,2024-10
+2024-10-03,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.549,2024-10
+2024-10-03,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unauthorized credit inquiries,0.982,2024-10
+2024-10-03,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.339,2024-10
+2024-10-04,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.259,2024-10
+2024-10-04,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.896,2024-10
+2024-10-04,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.689,2024-10
+2024-10-04,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.981,2024-10
+2024-10-04,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.229,2024-10
+2024-10-04,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.875,2024-10
+2024-10-04,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Late payments,0.982,2024-10
+2024-10-04,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Late payments,0.947,2024-10
+2024-10-04,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.52,2024-10
+2024-10-04,Credit reporting or other personal consumer reports,U.S. BANCORP,Late payments,0.709,2024-10
+2024-10-04,Credit reporting or other personal consumer reports,Synovus Bank,Late payments,0.776,2024-10
+2024-10-04,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Other credit-report problems,0.82,2024-10
+2024-10-04,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.979,2024-10
+2024-10-05,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unauthorized credit inquiries,0.994,2024-10
+2024-10-05,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Incorrect personal information,0.902,2024-10
+2024-10-05,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.219,2024-10
+2024-10-05,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.807,2024-10
+2024-10-05,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Other credit-report problems,0.816,2024-10
+2024-10-05,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Debt collection & validation,0.998,2024-10
+2024-10-05,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.369,2024-10
+2024-10-06,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Incorrect personal information,0.753,2024-10
+2024-10-06,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.574,2024-10
+2024-10-06,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unauthorized credit inquiries,0.829,2024-10
+2024-10-06,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.999,2024-10
+2024-10-06,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Incorrect personal information,0.736,2024-10
+2024-10-07,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.52,2024-10
+2024-10-07,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.233,2024-10
+2024-10-07,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.319,2024-10
+2024-10-07,Credit reporting or other personal consumer reports,CAPITAL ONE FINANCIAL CORPORATION,Unclassified,0.422,2024-10
+2024-10-07,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Bureau account disputes,0.813,2024-10
+2024-10-07,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.416,2024-10
+2024-10-07,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.447,2024-10
+2024-10-07,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.959,2024-10
+2024-10-07,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Other credit-report problems,0.973,2024-10
+2024-10-07,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.342,2024-10
+2024-10-08,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.339,2024-10
+2024-10-08,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.838,2024-10
+2024-10-08,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.764,2024-10
+2024-10-08,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unauthorized credit inquiries,0.887,2024-10
+2024-10-08,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.925,2024-10
+2024-10-08,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.719,2024-10
+2024-10-08,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Late payments,0.918,2024-10
+2024-10-08,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unauthorized credit inquiries,0.582,2024-10
+2024-10-09,Credit reporting or other personal consumer reports,Bridgecrest Acceptance Corporation,Bureau account disputes,0.468,2024-10
+2024-10-09,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Incorrect personal information,0.643,2024-10
+2024-10-09,Credit reporting or other personal consumer reports,TRUIST FINANCIAL CORPORATION,Unclassified,0.334,2024-10
+2024-10-09,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.339,2024-10
+2024-10-09,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.312,2024-10
+2024-10-09,Credit reporting or other personal consumer reports,CAPITAL ONE FINANCIAL CORPORATION,Late payments,0.637,2024-10
+2024-10-09,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Incorrect personal information,0.475,2024-10
+2024-10-10,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unauthorized credit inquiries,0.94,2024-10
+2024-10-10,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Incorrect personal information,0.75,2024-10
+2024-10-10,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.479,2024-10
+2024-10-10,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.33,2024-10
+2024-10-10,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.338,2024-10
+2024-10-10,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.432,2024-10
+2024-10-10,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.983,2024-10
+2024-10-10,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.707,2024-10
+2024-10-10,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Incorrect personal information,0.714,2024-10
+2024-10-10,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unauthorized credit inquiries,0.982,2024-10
+2024-10-10,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Late payments,0.979,2024-10
+2024-10-10,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.816,2024-10
+2024-10-10,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.943,2024-10
+2024-10-10,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.36,2024-10
+2024-10-10,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.689,2024-10
+2024-10-10,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.449,2024-10
+2024-10-11,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.996,2024-10
+2024-10-11,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.318,2024-10
+2024-10-11,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Other credit-report problems,0.99,2024-10
+2024-10-11,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.999,2024-10
+2024-10-11,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.946,2024-10
+2024-10-11,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.689,2024-10
+2024-10-11,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.378,2024-10
+2024-10-11,Credit reporting or other personal consumer reports,"CBC Companies, Inc.",Unclassified,0.431,2024-10
+2024-10-11,Credit reporting or other personal consumer reports,Larry H. Miller Group of Companies,Unclassified,0.416,2024-10
+2024-10-11,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Incorrect personal information,0.759,2024-10
+2024-10-11,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.442,2024-10
+2024-10-12,Credit reporting or other personal consumer reports,"Colony Brands, Inc.",Identity theft & fraudulent accounts,0.996,2024-10
+2024-10-12,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Debt collection & validation,0.67,2024-10
+2024-10-12,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.283,2024-10
+2024-10-12,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.577,2024-10
+2024-10-12,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Bureau account disputes,0.875,2024-10
+2024-10-12,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.907,2024-10
+2024-10-12,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.998,2024-10
+2024-10-12,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.999,2024-10
+2024-10-13,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.816,2024-10
+2024-10-13,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.369,2024-10
+2024-10-13,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.312,2024-10
+2024-10-13,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Bureau account disputes,0.591,2024-10
+2024-10-13,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.628,2024-10
+2024-10-14,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.398,2024-10
+2024-10-14,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.732,2024-10
+2024-10-14,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.349,2024-10
+2024-10-14,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unauthorized credit inquiries,0.982,2024-10
+2024-10-14,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.53,2024-10
+2024-10-14,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.597,2024-10
+2024-10-14,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.319,2024-10
+2024-10-14,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.427,2024-10
+2024-10-14,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Other credit-report problems,0.99,2024-10
+2024-10-14,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.968,2024-10
+2024-10-14,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.968,2024-10
+2024-10-14,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.74,2024-10
+2024-10-14,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.33,2024-10
+2024-10-14,Credit reporting or other personal consumer reports,"CITIBANK, N.A.",Unclassified,0.398,2024-10
+2024-10-14,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unauthorized credit inquiries,0.953,2024-10
+2024-10-14,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unauthorized credit inquiries,1.0,2024-10
+2024-10-14,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.818,2024-10
+2024-10-14,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.221,2024-10
+2024-10-15,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.602,2024-10
+2024-10-15,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.614,2024-10
+2024-10-15,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.603,2024-10
+2024-10-15,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Bankruptcy & public records,0.736,2024-10
+2024-10-15,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.309,2024-10
+2024-10-15,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.349,2024-10
+2024-10-15,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.334,2024-10
+2024-10-15,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Other credit-report problems,0.473,2024-10
+2024-10-16,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unauthorized credit inquiries,0.982,2024-10
+2024-10-16,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.397,2024-10
+2024-10-16,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.496,2024-10
+2024-10-16,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.499,2024-10
+2024-10-16,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.41,2024-10
+2024-10-16,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Incorrect personal information,0.573,2024-10
+2024-10-16,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.341,2024-10
+2024-10-16,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.334,2024-10
+2024-10-16,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.358,2024-10
+2024-10-16,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Incorrect personal information,0.582,2024-10
+2024-10-16,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.52,2024-10
+2024-10-16,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.334,2024-10
+2024-10-16,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Bureau account disputes,0.812,2024-10
+2024-10-17,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.689,2024-10
+2024-10-17,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Incorrect personal information,0.945,2024-10
+2024-10-17,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Late payments,0.996,2024-10
+2024-10-17,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.968,2024-10
+2024-10-17,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.448,2024-10
+2024-10-17,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Bankruptcy & public records,0.98,2024-10
+2024-10-17,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Bureau account disputes,0.914,2024-10
+2024-10-17,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.318,2024-10
+2024-10-17,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.385,2024-10
+2024-10-17,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.875,2024-10
+2024-10-18,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.948,2024-10
+2024-10-18,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.385,2024-10
+2024-10-18,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.437,2024-10
+2024-10-18,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unauthorized credit inquiries,0.982,2024-10
+2024-10-18,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.619,2024-10
+2024-10-18,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.999,2024-10
+2024-10-18,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.479,2024-10
+2024-10-19,Credit reporting or other personal consumer reports,"CBC Companies, Inc.",Unclassified,0.425,2024-10
+2024-10-19,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Incorrect personal information,0.516,2024-10
+2024-10-20,Credit reporting or other personal consumer reports,CL Holdings LLC,Late payments,0.636,2024-10
+2024-10-20,Credit reporting or other personal consumer reports,"Fidelity National Information Services, Inc. (FNIS)",Identity theft & fraudulent accounts,0.835,2024-10
+2024-10-20,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.966,2024-10
+2024-10-20,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Other credit-report problems,0.973,2024-10
+2024-10-21,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.322,2024-10
+2024-10-21,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unauthorized credit inquiries,0.982,2024-10
+2024-10-21,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Bureau account disputes,0.689,2024-10
+2024-10-21,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.755,2024-10
+2024-10-21,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unauthorized credit inquiries,0.982,2024-10
+2024-10-21,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.316,2024-10
+2024-10-21,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Debt collection & validation,0.804,2024-10
+2024-10-21,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.393,2024-10
+2024-10-21,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Bureau account disputes,0.79,2024-10
+2024-10-21,Credit reporting or other personal consumer reports,AMERICAN EXPRESS COMPANY,Late payments,0.853,2024-10
+2024-10-21,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.339,2024-10
+2024-10-21,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.654,2024-10
+2024-10-22,Credit reporting or other personal consumer reports,Western-Shamrock Corporation,Unclassified,0.372,2024-10
+2024-10-22,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Debt collection & validation,0.827,2024-10
+2024-10-22,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.365,2024-10
+2024-10-22,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Debt collection & validation,0.994,2024-10
+2024-10-22,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.535,2024-10
+2024-10-22,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.355,2024-10
+2024-10-22,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.366,2024-10
+2024-10-22,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Debt collection & validation,0.585,2024-10
+2024-10-22,Credit reporting or other personal consumer reports,"Opportunity Financial, LLC",Unclassified,0.419,2024-10
+2024-10-22,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Debt collection & validation,0.517,2024-10
+2024-10-23,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unauthorized credit inquiries,0.538,2024-10
+2024-10-23,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.349,2024-10
+2024-10-23,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Incorrect personal information,0.945,2024-10
+2024-10-23,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.677,2024-10
+2024-10-23,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Other credit-report problems,0.615,2024-10
+2024-10-23,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.907,2024-10
+2024-10-23,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.736,2024-10
+2024-10-23,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.373,2024-10
+2024-10-23,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unauthorized credit inquiries,0.982,2024-10
+2024-10-24,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.422,2024-10
+2024-10-24,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Late payments,0.947,2024-10
+2024-10-24,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.999,2024-10
+2024-10-24,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.312,2024-10
+2024-10-24,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Late payments,0.968,2024-10
+2024-10-24,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.826,2024-10
+2024-10-24,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.946,2024-10
+2024-10-24,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.881,2024-10
+2024-10-24,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Bureau account disputes,0.915,2024-10
+2024-10-24,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.619,2024-10
+2024-10-24,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Incorrect personal information,0.714,2024-10
+2024-10-24,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Debt collection & validation,0.918,2024-10
+2024-10-24,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.904,2024-10
+2024-10-25,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Other credit-report problems,0.99,2024-10
+2024-10-25,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Incorrect personal information,0.714,2024-10
+2024-10-25,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.808,2024-10
+2024-10-25,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.999,2024-10
+2024-10-25,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.999,2024-10
+2024-10-25,Credit reporting or other personal consumer reports,WELLS FARGO & COMPANY,Legal-template dispute letters,0.498,2024-10
+2024-10-25,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.457,2024-10
+2024-10-25,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.975,2024-10
+2024-10-25,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.415,2024-10
+2024-10-25,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Incorrect personal information,0.714,2024-10
+2024-10-25,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Other credit-report problems,0.5,2024-10
+2024-10-25,Credit reporting or other personal consumer reports,Self Financial Inc.,Unclassified,0.418,2024-10
+2024-10-25,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.907,2024-10
+2024-10-25,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unauthorized credit inquiries,0.566,2024-10
+2024-10-25,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.999,2024-10
+2024-10-25,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.706,2024-10
+2024-10-25,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.996,2024-10
+2024-10-26,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.552,2024-10
+2024-10-26,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Bureau account disputes,0.73,2024-10
+2024-10-26,Credit reporting or other personal consumer reports,DISCOVER BANK,Late payments,0.809,2024-10
+2024-10-27,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Late payments,0.98,2024-10
+2024-10-27,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.557,2024-10
+2024-10-27,Credit reporting or other personal consumer reports,"Fidelity National Information Services, Inc. (FNIS)",Identity theft & fraudulent accounts,0.811,2024-10
+2024-10-27,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Late payments,0.856,2024-10
+2024-10-28,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.908,2024-10
+2024-10-28,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.977,2024-10
+2024-10-28,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.575,2024-10
+2024-10-28,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.669,2024-10
+2024-10-28,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Bureau account disputes,0.959,2024-10
+2024-10-28,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.234,2024-10
+2024-10-28,Credit reporting or other personal consumer reports,"Portfolio Recovery Associates, LLC",Debt collection & validation,0.978,2024-10
+2024-10-28,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Late payments,0.964,2024-10
+2024-10-28,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.417,2024-10
+2024-10-28,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Incorrect personal information,0.551,2024-10
+2024-10-28,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Identity theft & fraudulent accounts,0.876,2024-10
+2024-10-29,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Bureau account disputes,0.498,2024-10
+2024-10-29,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.578,2024-10
+2024-10-29,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.414,2024-10
+2024-10-29,Credit reporting or other personal consumer reports,OneMain Finance Corporation,Legal-template dispute letters,0.847,2024-10
+2024-10-29,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Identity theft & fraudulent accounts,0.706,2024-10
+2024-10-29,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.18,2024-10
+2024-10-29,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.236,2024-10
+2024-10-29,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Incorrect personal information,0.935,2024-10
+2024-10-29,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Identity theft & fraudulent accounts,0.483,2024-10
+2024-10-29,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.394,2024-10
+2024-10-29,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Other credit-report problems,0.736,2024-10
+2024-10-29,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.985,2024-10
+2024-10-29,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unauthorized credit inquiries,0.982,2024-10
+2024-10-29,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Bureau account disputes,0.729,2024-10
+2024-10-30,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.557,2024-10
+2024-10-30,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.999,2024-10
+2024-10-30,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Bureau account disputes,0.472,2024-10
+2024-10-30,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.358,2024-10
+2024-10-30,Credit reporting or other personal consumer reports,JPMORGAN CHASE & CO.,Identity theft & fraudulent accounts,0.459,2024-10
+2024-10-30,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Late payments,0.982,2024-10
+2024-10-30,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Unclassified,0.268,2024-10
+2024-10-30,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.434,2024-10
+2024-10-30,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Legal-template dispute letters,0.982,2024-10
+2024-10-30,Credit reporting or other personal consumer reports,Advanced Resolution Services Inc.,Incorrect personal information,0.643,2024-10
+2024-10-30,Credit reporting or other personal consumer reports,"National Credit Systems,Inc.",Late payments,0.452,2024-10
+2024-10-30,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.354,2024-10
+2024-10-30,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Late payments,0.598,2024-10
+2024-10-31,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.999,2024-10
+2024-10-31,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Legal-template dispute letters,0.995,2024-10
+2024-10-31,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unauthorized credit inquiries,0.889,2024-10
+2024-10-31,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Legal-template dispute letters,0.925,2024-10
+2024-10-31,Credit reporting or other personal consumer reports,Experian Information Solutions Inc.,Late payments,0.963,2024-10
+2024-10-31,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Unclassified,0.256,2024-10
+2024-10-31,Credit reporting or other personal consumer reports,"EQUIFAX, INC.",Debt collection & validation,0.997,2024-10
+2024-10-31,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Incorrect personal information,0.621,2024-10
+2024-10-31,Credit reporting or other personal consumer reports,ZWICKER & ASSOCIATES,Late payments,0.983,2024-10
+2024-10-31,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.443,2024-10
+2024-10-31,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Bureau account disputes,0.829,2024-10
+2024-10-31,Credit reporting or other personal consumer reports,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Unclassified,0.447,2024-10

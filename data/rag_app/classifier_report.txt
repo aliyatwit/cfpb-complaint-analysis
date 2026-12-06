@@ -1,0 +1,32 @@
+Time-split evaluation (train < 2023-12, test 2023-12..2024-05)
+Train: 7,124  Test: 1,775
+
+                                      precision    recall  f1-score   support
+
+         Bankruptcy & public records      0.818     0.783     0.800        23
+             Bureau account disputes      0.659     0.696     0.677       125
+        Debt collection & validation      0.845     0.899     0.871        79
+Identity theft & fraudulent accounts      0.849     0.878     0.863       230
+      Incorrect personal information      0.840     0.840     0.840        94
+                       Late payments      0.892     0.955     0.922       155
+      Legal-template dispute letters      0.958     0.906     0.931       553
+        Other credit-report problems      0.976     0.873     0.922       189
+       Unauthorized credit inquiries      0.882     0.936     0.908       327
+
+                            accuracy                          0.888      1775
+                           macro avg      0.858     0.863     0.859      1775
+                        weighted avg      0.892     0.888     0.889      1775
+
+Confidence threshold 0.45: 89.0% of test narratives classified, accuracy on those 94.1%
+
+BERTopic outliers re-labelled by the classifier:
+Unclassified                            0.354
+Identity theft & fraudulent accounts    0.161
+Legal-template dispute letters          0.143
+Bureau account disputes                 0.101
+Late payments                           0.072
+Other credit-report problems            0.048
+Unauthorized credit inquiries           0.046
+Debt collection & validation            0.038
+Incorrect personal information          0.033
+Bankruptcy & public records             0.005
