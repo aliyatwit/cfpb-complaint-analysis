@@ -1,0 +1,5 @@
+Period,Topic,Method,Share MAE (percentage points),Estimated Volume MAE,Estimated Volume WAPE (%)
+Final Test,Unauthorized_Inquiries,Three-month average,0.78,552.0,14.39
+Final Test,Identity_Theft_Fraud,Ridge NLP,0.83,433.0,14.77
+Final Test,Incorrect_Personal_Information,Three-month average,0.7,276.0,24.37
+Final Test,Late_Payments,Ridge NLP,1.54,636.0,30.92
